@@ -1,0 +1,10 @@
+{
+  "name": "cam-auth",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "download-models": "node scripts/download-models.mjs"
+  }
+}
